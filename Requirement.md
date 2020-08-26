@@ -1,6 +1,9 @@
 1.Able to store the type of data the user wants.
-    - For instance, KU staff or students want to know what brand of sneaker that students within KU wear the most.
+
+- For instance, KU staff or students want to know what brand of sneaker that students within KU wear the most.
+
 2.Able to choose the format of presenting data.
-    - For instance, bringing the information contained in a graph or chart such as histogram, pie chart, line graph etc.
+
+- For instance, bringing the information contained in a graph or chart such as histogram, pie chart, line graph etc.
 
 
