@@ -1,1 +1,1 @@
-luv u 3000
+- Can store the type of data the user wants.
