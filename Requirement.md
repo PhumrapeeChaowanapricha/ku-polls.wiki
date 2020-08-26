@@ -6,4 +6,7 @@
 
 - For instance, bringing the information contained in a graph or chart such as histogram, pie chart, line graph etc.
 
+3.Specify the time when poll starts and closes.
+
+
 
