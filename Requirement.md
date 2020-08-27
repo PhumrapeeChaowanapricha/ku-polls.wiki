@@ -10,11 +10,11 @@
 
 - Show the specific time or duration of poll.
 
-4.allows to see the results of a poll or survey.
+4.Everyone can see the results of a poll or survey.
 
 - Show the result after poll close.
 
-5.edit your selection at any time during the survey.
+5.Edit your selection at any survey time duration.
 
 
 
