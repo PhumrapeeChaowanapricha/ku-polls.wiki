@@ -1,7 +1,7 @@
-Goal
+**Goal**
 
-Feature
+**Feature**
 
-Acceptance Criteria
+**Acceptance Criteria**
 
-Retrospective
+**Retrospective**
