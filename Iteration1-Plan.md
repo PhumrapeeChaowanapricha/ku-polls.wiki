@@ -14,4 +14,12 @@ To create a usable survey app where visitors can select questions and vote, all 
 
 **Acceptance Criteria**
 
+1.Web app able to pass all unit tests.
+
+2.All code is commit to github and each branch is up to date.
+
+3.Web app is work correctly.
+
 **Retrospective**
+
+(add later)
